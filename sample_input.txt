@@ -1,0 +1,37 @@
+{
+    "loads": [
+        {
+            "name": "LED Lighting",
+            "power_w": 100,
+            "ac_voltage": 230,
+            "dc_voltage": 48,
+            "ac_resistance": 0.5,
+            "dc_resistance": 0.1,
+            "ac_efficiency": 0.95,
+            "dc_efficiency": 0.98,
+            "power_factor": 0.9
+        },
+        {
+            "name": "Computer System",
+            "power_w": 250,
+            "ac_voltage": 230,
+            "dc_voltage": 48,
+            "ac_resistance": 0.4,
+            "dc_resistance": 0.15,
+            "ac_efficiency": 0.92,
+            "dc_efficiency": 0.97,
+            "power_factor": 0.95
+        },
+        {
+            "name": "Industrial Load",
+            "power_w": 500,
+            "ac_voltage": 230,
+            "dc_voltage": 48,
+            "ac_resistance": 0.3,
+            "dc_resistance": 0.2,
+            "ac_efficiency": 0.96,
+            "dc_efficiency": 0.94,
+            "power_factor": 0.85
+        }
+    ]
+}
